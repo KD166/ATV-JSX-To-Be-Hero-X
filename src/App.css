@@ -1,31 +1,56 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+body {
+  background-color: #5c5a5a; 
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  min-height: 100vh;
+  color: #ffffff;
 }
 
-.App-link {
-  color: #61dafb;
+.div {
+  background-color: #141414; 
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 15px;
+  padding: 35px;
+  width: 255px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(252, 250, 250, 0.593); 
+  transition: transform 0.4s ease;
 }
 
-.heart {
-  color: #ff0000;
+.div:hover {
+  transform: translateY(-5px);
 }
 
-.small {
-  font-size: 0.75rem;
+.div h1 {
+  color: #fa4040; 
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.div img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #000000; 
+  background-color: #000000;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.div p {
+  font-size: 1rem;
+  color: #ffffff;
+  margin: 10px 0;
+  text-align: left; 
+  padding-left: 15px;
+  border-left: 3px solid #ffffff; 
+}
+
+.div p strong {
+  color: #ffffff;
 }
